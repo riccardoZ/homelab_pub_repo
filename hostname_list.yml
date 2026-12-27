@@ -5,7 +5,7 @@ radarr : media-dwl-srv #192.168.1.93
 sonarr : media-dwl-srv #192.168.1.93
 lidarr : media-dwl-srv #192.168.1.93
 readarr : media-dwl-srv #192.168.1.93
-prowlarr : media-dwl-srv #192.168.1.82
+prowlarr : media-dwl-srv #192.168.1.93
 bazarr : media-dwl-srv #192.168.1.82
 qbittorrent : media-dwl-srv #192.168.1.82
 jellyfin : jellyfin #192.168.1.3
