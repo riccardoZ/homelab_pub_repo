@@ -8,6 +8,6 @@ readarr : media-dwl-srv #192.168.1.56
 prowlarr : media-dwl-srv #192.168.1.56
 bazarr : media-dwl-srv #192.168.1.56
 qbittorrent : media-dwl-srv #192.168.1.56
-jellyfin : jellyfin #192.168.1.58
+jellyfin : jellyfin #192.168.1.54
 syncthing_node_a : ct-TEST #192.168.1.49
 nextcloud : nextcloud-srv #192.168.1.102
