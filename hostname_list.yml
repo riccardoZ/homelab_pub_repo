@@ -1,6 +1,6 @@
 
 plex : plex-srv #192.168.1.55
-homer : jellyfin #192.168.1.53
+homer : home-lab-dash #192.168.1.53
 radarr : media-dwl-srv #192.168.1.56
 sonarr : media-dwl-srv #192.168.1.56
 lidarr : media-dwl-srv #192.168.1.56
